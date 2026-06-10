@@ -1,0 +1,13 @@
+id: edge_change_quantity
+name: Remove partial quantity
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add three bananas
+- Remove one banana
+- What's my basket?
+metrics:
+- basket_accuracy

@@ -1,0 +1,21 @@
+id: happy_multi_item_basket
+name: Multi-item basket with readback
+tags:
+- happy_path
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add bananas, baby spinach, and jasmine rice
+- Read back my basket please
+- Today 2 to 4 PM
+- Visa on file
+- Yes confirm
+- '5'
+- Bye
+metrics:
+- basket_accuracy
+- order_flow_complete
+assertions:
+- type: transcript_contains
+  value: banana

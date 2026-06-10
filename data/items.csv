@@ -1,0 +1,24 @@
+sku,name,category,price,unit,in_stock
+SKU001,Organic Whole Milk,dairy,4.49,gallon,true
+SKU002,Large Brown Eggs,dairy,5.99,dozen,true
+SKU003,Sharp Cheddar Cheese,dairy,6.29,8 oz block,true
+SKU004,Plain Greek Yogurt,dairy,5.49,32 oz tub,true
+SKU005,Bananas,produce,0.59,each,true
+SKU006,Red Delicious Apples,produce,3.99,3 lb bag,true
+SKU007,Roma Tomatoes,produce,2.49,lb,true
+SKU008,Baby Spinach,produce,3.29,5 oz bag,true
+SKU009,Sourdough Bread,bakery,4.99,loaf,true
+SKU010,Whole Wheat Bread,bakery,3.79,loaf,true
+SKU011,Ground Beef 85% Lean,meat,7.99,lb,true
+SKU012,Boneless Chicken Breast,meat,8.49,lb,true
+SKU013,Atlantic Salmon Fillet,seafood,12.99,lb,true
+SKU014,Extra Virgin Olive Oil,pantry,9.99,16.9 fl oz,true
+SKU015,Jasmine Rice,pantry,6.49,5 lb bag,true
+SKU016,Black Beans,pantry,1.29,15 oz can,true
+SKU017,Sparkling Water 12-pack,beverages,5.99,pack,true
+SKU018,Orange Juice,beverages,4.29,52 fl oz,true
+SKU019,Paper Towels 6-roll,household,8.99,pack,true
+SKU020,Dish Soap,household,3.49,24 fl oz,true
+SKU021,Vanilla Ice Cream,frozen,5.99,pint,true
+SKU022,Frozen Mixed Vegetables,frozen,2.99,16 oz bag,true
+SKU023,Organic Avocados,produce,2.49,each,false

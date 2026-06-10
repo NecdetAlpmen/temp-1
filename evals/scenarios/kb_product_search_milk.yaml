@@ -1,0 +1,13 @@
+id: kb_product_search_milk
+name: KB catalog search for milk
+tags:
+- kb_optional
+- ordering
+caller_phone: '+15551234567'
+requires_kb: true
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- How much is organic whole milk and is it in stock?
+- Add two to my basket
+metrics:
+- basket_accuracy

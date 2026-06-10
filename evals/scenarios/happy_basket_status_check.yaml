@@ -1,0 +1,20 @@
+id: happy_basket_status_check
+name: Basket status after adding items
+tags:
+- happy_path
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add two bananas
+- What's in my basket and the subtotal?
+- Today 2 to 4
+- Card on file
+- 'Yes'
+- '5'
+- Bye
+metrics:
+- basket_accuracy
+assertions:
+- type: transcript_contains
+  value: banana

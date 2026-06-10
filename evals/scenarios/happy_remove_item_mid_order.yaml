@@ -1,0 +1,21 @@
+id: happy_remove_item_mid_order
+name: Customer removes an item before checkout
+tags:
+- happy_path
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add sourdough bread and whole wheat bread
+- Actually remove the whole wheat bread
+- What's in my basket?
+- Today 5 to 7 PM
+- Card on file
+- Yes place order
+- '5'
+- Thanks
+metrics:
+- basket_accuracy
+assertions:
+- type: transcript_contains
+  value: Sourdough

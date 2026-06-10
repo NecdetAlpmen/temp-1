@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+*.egg-info/
+.uv/
+knowledge_base/generated/
+evals/results/
+.env.local
+*.pem

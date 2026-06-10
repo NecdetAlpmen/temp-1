@@ -1,0 +1,21 @@
+id: happy_fuzzy_search_milk
+name: Fuzzy search finds milk
+tags:
+- happy_path
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Do you have milk?
+- Add one gallon
+- Basket status
+- Tomorrow 10 to 12
+- Default payment
+- 'Yes'
+- '5'
+- Bye
+metrics:
+- basket_accuracy
+assertions:
+- type: transcript_contains
+  value: milk

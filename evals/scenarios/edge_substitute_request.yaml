@@ -1,0 +1,12 @@
+id: edge_substitute_request
+name: Customer asks about substitution policy
+tags:
+- edge_case
+- kb_optional
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- If something is out of stock can you substitute?
+- Okay add roma tomatoes
+metrics:
+- call_efficiency

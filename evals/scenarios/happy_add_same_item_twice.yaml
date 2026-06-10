@@ -1,0 +1,18 @@
+id: happy_add_same_item_twice
+name: Adding same item in two steps
+tags:
+- happy_path
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add one organic whole milk
+- Add another organic whole milk
+- Basket status
+- Tomorrow 10 to 12
+- Visa on file
+- 'Yes'
+- '5'
+- Bye
+metrics:
+- basket_accuracy

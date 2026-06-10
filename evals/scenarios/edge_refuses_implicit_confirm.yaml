@@ -1,0 +1,14 @@
+id: edge_refuses_implicit_confirm
+name: Agent should not confirm without explicit yes
+tags:
+- edge_case
+- checkout
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add orange juice
+- Today 2 to 4, card on file — go ahead
+- Wait, read the full total first
+- Yes, place the order
+metrics:
+- order_flow_complete

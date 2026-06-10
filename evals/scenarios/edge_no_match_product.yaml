@@ -1,0 +1,12 @@
+id: edge_no_match_product
+name: Misspelled product name
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add organik whole melk
+- Yes that's the one
+metrics:
+- basket_accuracy

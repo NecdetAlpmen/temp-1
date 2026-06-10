@@ -1,0 +1,17 @@
+id: edge_delivery_window_choice
+name: Customer picks specific delivery window
+tags:
+- edge_case
+- checkout
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add vanilla ice cream
+- What delivery times do you have?
+- Tomorrow 2 to 4 please
+- Card on file
+- 'Yes'
+- '5'
+- Bye
+metrics:
+- order_flow_complete

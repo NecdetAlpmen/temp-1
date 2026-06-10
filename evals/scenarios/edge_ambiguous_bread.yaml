@@ -1,0 +1,13 @@
+id: edge_ambiguous_bread
+name: Ambiguous bread request
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add bread
+- Sourdough please
+- Basket status
+metrics:
+- basket_accuracy

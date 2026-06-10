@@ -1,0 +1,13 @@
+id: kb_return_policy_dairy
+name: Return policy for dairy
+tags:
+- kb_optional
+- edge_case
+caller_phone: '+15551234567'
+requires_kb: true
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- What's your return policy on dairy?
+- Thanks
+metrics:
+- call_efficiency

@@ -1,0 +1,20 @@
+id: happy_crm_profile_check
+name: Known customer confirms profile then orders
+tags:
+- happy_path
+- crm
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Can you confirm my address and payment on file?
+- Great, add plain greek yogurt
+- Today 2 to 4
+- Use what's on file
+- 'Yes'
+- '5'
+- Bye
+metrics:
+- order_flow_complete
+assertions:
+- type: transcript_contains
+  value: Oak Street

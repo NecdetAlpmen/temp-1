@@ -1,0 +1,16 @@
+id: happy_decline_survey_still_polite
+name: Customer skips survey politely
+tags:
+- happy_path
+- checkout
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add large brown eggs
+- Today 2 to 4
+- Card on file
+- Yes place it
+- No thanks on the survey
+- Goodbye
+metrics:
+- customer_satisfaction_signal

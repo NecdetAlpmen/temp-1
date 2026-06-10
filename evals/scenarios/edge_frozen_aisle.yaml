@@ -1,0 +1,12 @@
+id: edge_frozen_aisle
+name: Order from frozen section
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add frozen mixed vegetables
+- Basket status
+metrics:
+- basket_accuracy

@@ -1,0 +1,18 @@
+id: happy_list_categories
+name: Customer browses categories then orders
+tags:
+- happy_path
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- What departments do you have?
+- Add sparkling water from beverages
+- Basket total?
+- Today 2 to 4
+- Visa ending in 4242
+- Yes please
+- '4'
+- Goodbye
+metrics:
+- call_efficiency

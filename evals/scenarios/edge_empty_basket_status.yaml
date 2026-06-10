@@ -1,0 +1,11 @@
+id: edge_empty_basket_status
+name: Basket status when empty
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- What's in my basket?
+metrics:
+- call_efficiency

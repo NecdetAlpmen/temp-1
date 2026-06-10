@@ -1,0 +1,13 @@
+id: edge_remove_all_of_item
+name: Remove all of an item
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add two bananas and one spinach
+- Remove all bananas
+- Basket status
+metrics:
+- basket_accuracy

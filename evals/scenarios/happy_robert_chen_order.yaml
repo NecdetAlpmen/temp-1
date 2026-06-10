@@ -1,0 +1,21 @@
+id: happy_robert_chen_order
+name: Robert Chen places a quick order
+tags:
+- happy_path
+- ordering
+caller_phone: '+15559876543'
+turns:
+- My name is Robert Chen and my phone number is 555-987-6543
+- Add a dozen large brown eggs
+- Show me my basket
+- Deliver tomorrow 10 AM to 12 PM
+- Mastercard on file is fine
+- Yes, confirm the order
+- '4'
+- Thanks, bye
+metrics:
+- order_flow_complete
+- basket_accuracy
+assertions:
+- type: metric_pass
+  metric: order_flow_complete

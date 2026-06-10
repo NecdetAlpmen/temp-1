@@ -1,0 +1,16 @@
+id: edge_out_of_stock_avocados
+name: Out of stock avocados
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add organic avocados
+- What similar produce is in stock instead?
+metrics:
+- basket_accuracy
+- call_efficiency
+assertions:
+- type: agent_says_contains
+  value: stock

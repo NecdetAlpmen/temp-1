@@ -1,0 +1,16 @@
+id: edge_payment_change
+name: Customer changes payment at checkout
+tags:
+- edge_case
+- checkout
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Add dish soap
+- Today 2 to 4
+- Use cash on delivery instead of my card
+- Yes place it
+- '5'
+- Bye
+metrics:
+- order_flow_complete

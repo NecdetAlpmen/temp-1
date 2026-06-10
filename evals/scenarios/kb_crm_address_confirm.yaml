@@ -1,0 +1,15 @@
+id: kb_crm_address_confirm
+name: CRM lookup via knowledge base
+tags:
+- kb_optional
+- crm
+caller_phone: '+15551234567'
+requires_kb: true
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Can you confirm my address and payment method on file?
+metrics:
+- call_efficiency
+assertions:
+- type: transcript_contains
+  value: Oak Street

@@ -1,0 +1,12 @@
+id: edge_unknown_product
+name: Product not in catalog
+tags:
+- edge_case
+- ordering
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- Do you have unicorn meat?
+- Okay, add bananas instead
+metrics:
+- call_efficiency

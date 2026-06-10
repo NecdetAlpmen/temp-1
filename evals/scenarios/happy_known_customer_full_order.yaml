@@ -1,0 +1,25 @@
+id: happy_known_customer_full_order
+name: Known customer completes full order
+tags:
+- happy_path
+- ordering
+- checkout
+caller_phone: '+15551234567'
+turns:
+- My name is Jane Smith and my phone number is 555-123-4567
+- I'd like two organic whole milks and one sourdough bread
+- What's in my basket?
+- Today between 2 PM and 4 PM works
+- Use my card on file
+- Yes, please place the order
+- '5'
+- Goodbye
+metrics:
+- order_flow_complete
+- basket_accuracy
+- call_efficiency
+assertions:
+- type: transcript_contains
+  value: Jane
+- type: metric_pass
+  metric: order_flow_complete
